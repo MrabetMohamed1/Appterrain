@@ -1,0 +1,122 @@
+[
+  {
+    "id": "59f6938c-1727-4fe2-9474-f98405c05770",
+    "nom": "C7",
+    "type": "tennis",
+    "couleur": "#C4632A",
+    "actif": true,
+    "prixParCreneau": 30,
+    "blocageAdmin": {
+      "actif": false,
+      "motif": "",
+      "bloquePar": null,
+      "dateDebut": null,
+      "dateFin": null
+    }
+  },
+  {
+    "id": "9bd4f13a-512e-4461-9e59-1fc01179e899",
+    "nom": "C8",
+    "type": "tennis",
+    "couleur": "#7B4FA6",
+    "actif": true,
+    "prixParCreneau": 30,
+    "blocageAdmin": {
+      "actif": false,
+      "motif": "",
+      "bloquePar": null,
+      "dateDebut": null,
+      "dateFin": null
+    }
+  },
+  {
+    "id": "0bb1a3b6-cacd-4f58-953e-aed45232f6e6",
+    "nom": "C9",
+    "type": "tennis",
+    "couleur": "#4CAF50",
+    "actif": true,
+    "prixParCreneau": 30,
+    "blocageAdmin": {
+      "actif": false,
+      "motif": "",
+      "bloquePar": null,
+      "dateDebut": null,
+      "dateFin": null
+    }
+  },
+  {
+    "id": "57bd9d77-841d-48ed-a407-e8a43160bdfd",
+    "nom": "C10",
+    "type": "tennis",
+    "couleur": "#2E8B9A",
+    "actif": true,
+    "prixParCreneau": 30,
+    "blocageAdmin": {
+      "actif": false,
+      "motif": "",
+      "bloquePar": null,
+      "dateDebut": null,
+      "dateFin": null
+    }
+  },
+  {
+    "id": "4a8fc693-fce4-4512-8f6d-c23791c3a099",
+    "nom": "C11",
+    "type": "tennis",
+    "couleur": "#C4632A",
+    "actif": true,
+    "prixParCreneau": 30,
+    "blocageAdmin": {
+      "actif": false,
+      "motif": "",
+      "bloquePar": null,
+      "dateDebut": null,
+      "dateFin": null
+    }
+  },
+  {
+    "id": "31dbf9a9-69fe-435c-85a0-abc882f8645c",
+    "nom": "C12",
+    "type": "tennis",
+    "couleur": "#7B4FA6",
+    "actif": true,
+    "prixParCreneau": 30,
+    "blocageAdmin": {
+      "actif": false,
+      "motif": "",
+      "bloquePar": null,
+      "dateDebut": null,
+      "dateFin": null
+    }
+  },
+  {
+    "id": "8b274af1-5594-4538-b174-969b402ce742",
+    "nom": "P1",
+    "type": "padel",
+    "couleur": "#C4632A",
+    "actif": true,
+    "prixParCreneau": 45,
+    "blocageAdmin": {
+      "actif": false,
+      "motif": "",
+      "bloquePar": null,
+      "dateDebut": null,
+      "dateFin": null
+    }
+  },
+  {
+    "id": "1c747f27-645d-429e-8447-ad7afd131575",
+    "nom": "P2",
+    "type": "padel",
+    "couleur": "#7B4FA6",
+    "actif": true,
+    "prixParCreneau": 45,
+    "blocageAdmin": {
+      "actif": false,
+      "motif": "",
+      "bloquePar": null,
+      "dateDebut": null,
+      "dateFin": null
+    }
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "cda87614-aaee-43b4-829d-bee2f3ca08cf",
+    "nom": "Admin",
+    "prenom": "ASMJG",
+    "email": "admin@asmjg.tn",
+    "motDePasse": "$2a$10$gIOwuIFYjLBocSf4rENjUuY8sMJGJYfnXDnKm.yLiJwp30B/.tQZC",
+    "role": "admin",
+    "initiales": "AA",
+    "telephone": "+216 70 000 000",
+    "solde": 0,
+    "actif": true,
+    "dateCreation": "2026-03-23T00:08:36.391Z"
+  },
+  {
+    "id": "31cb1d5d-5e18-4377-b448-b79c92babf93",
+    "nom": "Mohamed",
+    "prenom": "Mrabet",
+    "email": "mohamed@asmjg.tn",
+    "motDePasse": "$2a$10$s1uOMT8GK2wa4bRSIu1RSeI7tXPGQ/1RQDc8xeH9x.MykCpUKZJ76",
+    "role": "user",
+    "initiales": "MM",
+    "telephone": "56302002",
+    "solde": 130,
+    "actif": true,
+    "dateCreation": "2026-03-23T00:43:57.826Z"
+  },
+  {
+    "id": "4b18cb10-94a0-4fcb-976d-c16f661adc8a",
+    "nom": "Amin",
+    "prenom": "Mrabet",
+    "email": "amin@asmjg.tn",
+    "motDePasse": "$2a$10$qvdD58412dacMYyLC9Ti/uLpnelw965y.IXI2xuEtKPzirgqpX/KG",
+    "role": "user",
+    "initiales": "MA",
+    "telephone": "26262626",
+    "solde": 10,
+    "actif": true,
+    "dateCreation": "2026-03-24T09:45:40.875Z"
+  }
+]

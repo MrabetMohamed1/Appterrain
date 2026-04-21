@@ -1,0 +1,123 @@
+[
+  {
+    "id": "03d60dfd-e932-45d3-8471-ce9fb86d61c1",
+    "userId": "31cb1d5d-5e18-4377-b448-b79c92babf93",
+    "type": "credit",
+    "montant": 60,
+    "soldeAvant": 0,
+    "soldeApres": 60,
+    "description": "Rechargement par admin",
+    "date": "2026-03-23T00:47:39.998Z",
+    "creePar": "cda87614-aaee-43b4-829d-bee2f3ca08cf"
+  },
+  {
+    "id": "1ac2966d-b139-4fa6-977c-920f85676f79",
+    "userId": "31cb1d5d-5e18-4377-b448-b79c92babf93",
+    "type": "debit",
+    "montant": -30,
+    "soldeAvant": 60,
+    "soldeApres": 30,
+    "description": "Réservation C7 - 2026-03-23 07:00-08:00",
+    "date": "2026-03-23T00:49:00.928Z",
+    "creePar": "system"
+  },
+  {
+    "id": "8de8e4cf-ce49-4caf-8e66-169d27272f9a",
+    "userId": "31cb1d5d-5e18-4377-b448-b79c92babf93",
+    "type": "debit",
+    "montant": -30,
+    "soldeAvant": 30,
+    "soldeApres": 0,
+    "description": "Réservation C9 - 2026-03-23 07:00-08:00",
+    "date": "2026-03-23T00:49:05.947Z",
+    "creePar": "system"
+  },
+  {
+    "id": "8a8c0c2c-680a-492f-857e-0aa92fc4f1e2",
+    "userId": "31cb1d5d-5e18-4377-b448-b79c92babf93",
+    "type": "remboursement",
+    "montant": 30,
+    "soldeAvant": 0,
+    "soldeApres": 30,
+    "description": "Remboursement - C7 - 2026-03-23 07:00-08:00",
+    "date": "2026-03-23T01:05:21.352Z",
+    "creePar": "31cb1d5d-5e18-4377-b448-b79c92babf93"
+  },
+  {
+    "id": "262e73b7-91ee-41f5-9773-30ef7f82501c",
+    "userId": "4b18cb10-94a0-4fcb-976d-c16f661adc8a",
+    "type": "credit",
+    "montant": 100,
+    "soldeAvant": 0,
+    "soldeApres": 100,
+    "description": "Rechargement par admin",
+    "date": "2026-03-24T09:45:57.505Z",
+    "creePar": "cda87614-aaee-43b4-829d-bee2f3ca08cf"
+  },
+  {
+    "id": "1beddfe0-31c4-4180-8051-4e78f1d04ee4",
+    "userId": "4b18cb10-94a0-4fcb-976d-c16f661adc8a",
+    "type": "debit",
+    "montant": -30,
+    "soldeAvant": 100,
+    "soldeApres": 70,
+    "description": "Réservation C7 - 2026-03-24 17:00-18:00",
+    "date": "2026-03-24T09:46:24.780Z",
+    "creePar": "system"
+  },
+  {
+    "id": "42fdc9ae-dc80-491f-beb4-23a11cbc925d",
+    "userId": "4b18cb10-94a0-4fcb-976d-c16f661adc8a",
+    "type": "debit",
+    "montant": -30,
+    "soldeAvant": 70,
+    "soldeApres": 40,
+    "description": "Réservation C8 - 2026-03-24 18:00-19:00",
+    "date": "2026-03-24T09:47:14.259Z",
+    "creePar": "system"
+  },
+  {
+    "id": "0c35c663-7b18-4f0f-96b8-f942556c11fe",
+    "userId": "4b18cb10-94a0-4fcb-976d-c16f661adc8a",
+    "type": "remboursement",
+    "montant": 30,
+    "soldeAvant": 40,
+    "soldeApres": 70,
+    "description": "Remboursement - C7 - 2026-03-24 17:00-18:00",
+    "date": "2026-03-24T09:47:30.198Z",
+    "creePar": "4b18cb10-94a0-4fcb-976d-c16f661adc8a"
+  },
+  {
+    "id": "5f6fd3b8-187e-43a1-8012-c74481001cfa",
+    "userId": "31cb1d5d-5e18-4377-b448-b79c92babf93",
+    "type": "credit",
+    "montant": 100,
+    "soldeAvant": 30,
+    "soldeApres": 130,
+    "description": "Rechargement par admin",
+    "date": "2026-03-24T16:54:13.893Z",
+    "creePar": "cda87614-aaee-43b4-829d-bee2f3ca08cf"
+  },
+  {
+    "id": "27c5a429-d103-4a13-8882-c02efb5a2e59",
+    "userId": "4b18cb10-94a0-4fcb-976d-c16f661adc8a",
+    "type": "debit",
+    "montant": -30,
+    "soldeAvant": 70,
+    "soldeApres": 40,
+    "description": "Réservation C7 - 2026-03-24 06:00-07:00",
+    "date": "2026-03-24T16:57:20.394Z",
+    "creePar": "system"
+  },
+  {
+    "id": "818fb668-62fe-4e09-873a-334dd5bd1bde",
+    "userId": "4b18cb10-94a0-4fcb-976d-c16f661adc8a",
+    "type": "debit",
+    "montant": -30,
+    "soldeAvant": 40,
+    "soldeApres": 10,
+    "description": "Réservation C8 - 2026-03-24 06:00-07:00",
+    "date": "2026-03-24T16:58:34.174Z",
+    "creePar": "system"
+  }
+]
